@@ -66,3 +66,7 @@ This architecture was preferred for the original project's requirements around i
 
 ## License
 MIT. Upstream projects and dependencies are separately licensed.
+
+## Community and contributions
+
+Review the architecture and synthetic examples, and propose version-pinned experiments for ingestion, retrieval and recovery. Open a GitHub issue with relevant versions, expected behavior and reproducible steps, where applicable. If this repository is useful to your work, consider starring it.
